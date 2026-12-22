@@ -1,0 +1,97 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="app_name">Secure Login</string>
+
+    <!-- Header -->
+    <string name="login_title">Login</string>
+    <string name="login_subtitle">Complete all 5 conditions to log in</string>
+    <string name="counter_format">%1$d/%2$d</string>
+    <string name="reset">Reset</string>
+    <string name="reset_done">All verifications cleared</string>
+
+    <!-- Camera -->
+    <string name="mode_smile">Smile (Front)</string>
+    <string name="mode_color">Color (Rear)</string>
+    <string name="camera_hint_smile">Look at the camera and smile</string>
+    <string name="camera_hint_color">Hold something %1$s inside the square</string>
+    <string name="camera_hint_smile_done">Smile verified · Switching to rear camera…</string>
+    <string name="camera_hint_color_done">Color verified · Switching to front camera…</string>
+    <string name="camera_hint_all_done">Camera checks verified</string>
+    <string name="camera_unavailable">This camera isn\'t available on this device</string>
+    <string name="camera_error">Couldn\'t start the camera</string>
+    <string name="camera_permission_title">Camera access needed</string>
+    <string name="camera_permission_body">The camera is used to detect a smile and a color. Images are processed on this device only.</string>
+    <string name="camera_permission_body_blocked">Camera access is blocked. You can allow it in the app settings.</string>
+    <string name="camera_permission_needed">Camera permission required</string>
+    <string name="camera_permission_denied_forever">Camera blocked · Allow it in Settings</string>
+    <string name="grant_access">Allow access</string>
+    <string name="open_settings">Open Settings</string>
+    <string name="settings_short">Settings</string>
+    <string name="settings_unavailable">Couldn\'t open Settings</string>
+
+    <!-- Password -->
+    <string name="password_hint">Password</string>
+    <string name="password_helper">Password must contain the battery percentage</string>
+    <string name="password_helper_debug">Password must contain the battery percentage (debug: %1$d)</string>
+
+    <!-- Condition titles -->
+    <string name="cond_smile_title">Smile at the camera</string>
+    <string name="cond_battery_title">Battery percentage in password</string>
+    <string name="cond_volume_title">Volume Up, then Down</string>
+    <string name="cond_north_title">Face North</string>
+    <string name="cond_color_title">Show a color to the camera</string>
+
+    <!-- Smile -->
+    <string name="smile_idle">Smile at the front camera</string>
+    <string name="smile_no_face">No face detected</string>
+    <string name="smile_face">Face detected · Smile</string>
+    <string name="smile_holding">Detecting smile…</string>
+    <string name="smile_verified">Smile verified</string>
+
+    <!-- Battery -->
+    <string name="battery_empty">Enter a password containing the battery percentage</string>
+    <string name="battery_invalid">Password doesn\'t contain the battery percentage</string>
+    <string name="battery_valid">Password contains the battery percentage</string>
+    <string name="battery_unknown">Couldn\'t read the battery percentage</string>
+
+    <!-- Volume keys -->
+    <string name="volume_idle">Press Volume Up, then Volume Down · 0/2</string>
+    <string name="volume_waiting" tools:ignore="TypographyFractions">Now press Volume Down · 1/2</string>
+    <string name="volume_wrong_order">Press Volume Up first, then Volume Down · 0/2</string>
+    <string name="volume_verified">Verified · 2/2</string>
+
+    <!-- Face north -->
+    <string name="north_waiting">Point the phone north</string>
+    <string name="north_tracking">Heading: %1$d° %2$s · Turn to North (0°)</string>
+    <string name="north_holding">Hold north (%1$d° %2$s)…</string>
+    <string name="north_with_calibration">%1$s · Figure-8 to calibrate</string>
+    <string name="north_unavailable">Compass sensor unavailable</string>
+    <string name="north_verified">Verified · Facing North</string>
+
+    <!-- Color -->
+    <string name="color_idle">Show a %1$s object in the center of the rear camera</string>
+    <string name="color_progress">Matching %1$s: %2$d%%</string>
+    <string name="color_verified">Color verified</string>
+    <string name="color_blue">blue</string>
+    <string name="color_green">green</string>
+    <string name="color_red">red</string>
+    <string name="color_yellow">yellow</string>
+
+    <!-- Login -->
+    <string name="login_button">Login</string>
+    <string name="login_missing">Missing: %1$s</string>
+    <string name="missing_smile">smile</string>
+    <string name="missing_battery">password</string>
+    <string name="missing_volume">volume keys</string>
+    <string name="missing_north">Face North</string>
+    <string name="missing_color">color</string>
+
+    <!-- Accessibility -->
+    <string name="cd_camera_smile">Switch to smile mode</string>
+    <string name="cd_camera_color">Switch to color mode</string>
+    <string name="cd_success">Approved</string>
+
+    <!-- Success -->
+    <string name="success_title">Login approved</string>
+    <string name="success_body">All 5 conditions were verified.</string>
+    <string name="success_logout">Logout &amp; Reset</string>
+</resources>

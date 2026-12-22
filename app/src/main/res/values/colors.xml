@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="bg">#FAFAFA</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="border">#E4E4E7</color>
+    <color name="muted">#F4F4F5</color>
+    <color name="text_primary">#18181B</color>
+    <color name="text_secondary">#71717A</color>
+    <color name="pending">#A1A1AA</color>
+    <color name="disabled_bg">#D4D4D8</color>
+    <color name="disabled_text">#71717A</color>
+    <color name="verified">#16A34A</color>
+    <color name="error">#DC2626</color>
+    <color name="camera_bg">#18181B</color>
+    <color name="camera_hint_bg">#9918181B</color>
+</resources>
